@@ -1,0 +1,2 @@
+# QuickTrade.-Com
+Forex broker
